@@ -1,0 +1,14 @@
+button {
+    color: rgb(248, 250, 248);
+    background-color: rgb(0, 91, 29);
+    font-family: "Times New Roman", Times, serif;
+    border: 2px solid rgb(0, 91, 29); /* green */
+    padding: 20px;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
